@@ -1,0 +1,175 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091"
+  },
+  "version": "v1.0.0",
+  "id": "abrar.attempt-counter-redux",
+  "name": "Attempt Counter Redux",
+  "developer": "Abrar",
+  "description": "Replace the in-level attempt counter with a custom PNG banner and/or a custom BMFont, with neon pulse, drop shadow and fade-in.",
+  "tags": ["gameplay", "customization", "interface"],
+  "settings": {
+    "general-title": {
+      "type": "title",
+      "name": "Modes"
+    },
+    "enabled": {
+      "type": "bool",
+      "name": "Enable custom counter",
+      "description": "Master switch. When off the vanilla attempt label is used.",
+      "default": true
+    },
+    "image-enabled": {
+      "type": "bool",
+      "name": "Image / banner mode",
+      "description": "Show your custom PNG in place of the attempt label.",
+      "default": true
+    },
+    "font-enabled": {
+      "type": "bool",
+      "name": "Custom font mode",
+      "description": "Render the live attempt number in your custom BMFont. Can be layered on top of the banner.",
+      "default": false
+    },
+    "image-title": {
+      "type": "title",
+      "name": "Banner image"
+    },
+    "image-path": {
+      "type": "file",
+      "name": "Banner PNG",
+      "description": "Pick any .png file. Picking nothing falls back to the vanilla label.",
+      "default": "Pick a PNG banner",
+      "control": {
+        "dialog": "open",
+        "filters": [
+          { "files": ["*.png"], "description": "PNG images" }
+        ]
+      }
+    },
+    "image-scale": {
+      "type": "float",
+      "name": "Image scale",
+      "default": 0.6,
+      "min": 0.05,
+      "max": 4.0,
+      "control": { "slider": true, "slider-step": 0.05, "arrows": true, "arrow-step": 0.05, "input": true }
+    },
+    "image-opacity": {
+      "type": "int",
+      "name": "Image opacity",
+      "default": 255,
+      "min": 0,
+      "max": 255,
+      "control": { "slider": true, "slider-step": 1, "arrows": true, "input": true }
+    },
+    "image-offset-x": {
+      "type": "float",
+      "name": "Image X offset",
+      "default": 0.0,
+      "min": -400.0,
+      "max": 400.0,
+      "control": { "slider": true, "slider-step": 1.0, "arrows": true, "input": true }
+    },
+    "image-offset-y": {
+      "type": "float",
+      "name": "Image Y offset",
+      "default": 0.0,
+      "min": -300.0,
+      "max": 300.0,
+      "control": { "slider": true, "slider-step": 1.0, "arrows": true, "input": true }
+    },
+    "font-title": {
+      "type": "title",
+      "name": "Bitmap font"
+    },
+    "font-path": {
+      "type": "file",
+      "name": "BMFont .fnt",
+      "description": "Pick a .fnt file. The matching .png spritesheet must sit next to it with the same base name.",
+      "default": "Pick a .fnt file",
+      "control": {
+        "dialog": "open",
+        "filters": [
+          { "files": ["*.fnt"], "description": "AngelCode BMFont" }
+        ]
+      }
+    },
+    "font-scale": {
+      "type": "float",
+      "name": "Font scale",
+      "default": 0.7,
+      "min": 0.05,
+      "max": 4.0,
+      "control": { "slider": true, "slider-step": 0.05, "arrows": true, "input": true }
+    },
+    "font-offset-x": {
+      "type": "float",
+      "name": "Font X offset",
+      "default": 0.0,
+      "min": -400.0,
+      "max": 400.0,
+      "control": { "slider": true, "slider-step": 1.0, "arrows": true, "input": true }
+    },
+    "font-offset-y": {
+      "type": "float",
+      "name": "Font Y offset",
+      "default": 0.0,
+      "min": -300.0,
+      "max": 300.0,
+      "control": { "slider": true, "slider-step": 1.0, "arrows": true, "input": true }
+    },
+    "font-prefix": {
+      "type": "string",
+      "name": "Prefix",
+      "description": "Text shown before the number. Example: 'Attempt '.",
+      "default": "Attempt "
+    },
+    "fx-title": {
+      "type": "title",
+      "name": "Visual effects"
+    },
+    "fx-pulse": {
+      "type": "bool",
+      "name": "Neon colour pulse",
+      "description": "Cycles the tint through a neon palette.",
+      "default": true
+    },
+    "fx-pulse-speed": {
+      "type": "float",
+      "name": "Pulse speed",
+      "default": 1.5,
+      "min": 0.1,
+      "max": 10.0,
+      "control": { "slider": true, "slider-step": 0.1, "arrows": true, "input": true }
+    },
+    "fx-shadow": {
+      "type": "bool",
+      "name": "Drop shadow",
+      "default": true
+    },
+    "fx-shadow-offset": {
+      "type": "float",
+      "name": "Shadow offset",
+      "default": 3.0,
+      "min": 0.0,
+      "max": 20.0,
+      "control": { "slider": true, "slider-step": 0.5, "arrows": true, "input": true }
+    },
+    "fx-fade": {
+      "type": "bool",
+      "name": "Fade in on start / reset",
+      "default": true
+    },
+    "fx-fade-duration": {
+      "type": "float",
+      "name": "Fade duration (seconds)",
+      "default": 0.45,
+      "min": 0.05,
+      "max": 3.0,
+      "control": { "slider": true, "slider-step": 0.05, "arrows": true, "input": true }
+    }
+  }
+}
