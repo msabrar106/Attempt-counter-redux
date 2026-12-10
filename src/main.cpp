@@ -208,7 +208,7 @@ class $modify(ACRPlayLayer, PlayLayer) {
         auto pngGuess = fnt;
         pngGuess.replace_extension(".png");
         if (!acr::isReadableFile(pngGuess)) {
-            log::warn("Attempt Counter Redux: {} has no matching .png next to it", fnt.string());
+            log::warn("Attempt Counter Redux: has no matching .png next to it", fnt.string());
             return false;
         }
 
